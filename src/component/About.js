@@ -48,12 +48,6 @@ export default function About() {
           </div>
         </div>
 
-        {/* Resume Download Button */}
-          { /* <Button asChild>
-          <a href="/AlaminMiah-Resume.pdf" download>
-            Download Resume
-          </a>
-        </Button> */}
       </div>
     </section>
   )
